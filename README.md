@@ -1,20 +1,20 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 09 November 2026 - To: 06 December 2026
+From: 09 November 2026 - To: 08 December 2026
 
-Total Time: 6 hrs 3 mins
+Total Time: 9 hrs 11 mins
 
-Nix              1 hrs 17 mins   █████▒░░░░░░░░░░░░░░░░░░░   21.19 %
-Rgbds assembly   1 hrs 7 mins    ████▓░░░░░░░░░░░░░░░░░░░░   18.32 %
-C                1 hrs 2 mins    ████▒░░░░░░░░░░░░░░░░░░░░   17.13 %
-Python           0 hrs 29 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 %
-C#               0 hrs 28 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 %
-Json             0 hrs 24 mins   █▓░░░░░░░░░░░░░░░░░░░░░░░   06.73 %
-Unknown          0 hrs 17 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   04.73 %
-XML              0 hrs 12 mins   ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.26 %
-Java             0 hrs 12 mins   ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.23 %
-Brainfuck        0 hrs 7 mins    ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.06 %
+C                2 hrs 40 mins   ███████▒░░░░░░░░░░░░░░░░░   28.98 %
+Nix              1 hrs 17 mins   ███▒░░░░░░░░░░░░░░░░░░░░░   13.97 %
+Rgbds assembly   1 hrs 1 mins    ██▓░░░░░░░░░░░░░░░░░░░░░░   11.07 %
+Text             0 hrs 46 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 %
+Python           0 hrs 39 mins   █▓░░░░░░░░░░░░░░░░░░░░░░░   07.11 %
+C#               0 hrs 28 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.13 %
+Json             0 hrs 27 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   04.86 %
+Unknown          0 hrs 20 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 %
+JSX              0 hrs 15 mins   ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.66 %
+XML              0 hrs 12 mins   ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.15 %
 ```
 
 <!--END_SECTION:waka-->
